@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC College - Contact Us</title>
+    <style>
+        
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: #f4f7ff;
+}
+
+/* Header */
+
+header {
+    background: #102a56;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #ffc857;
+}
+
+.logo i {
+    margin-right: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #ffc857;
+}
+
+/* Banner */
+
+.banner {
+    background: linear-gradient(
+        120deg, #102a56, #2474b5
+    );
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.banner h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    font-size: 18px;
+}
+
+/* Contact section */
+
+.contact-section {
+    max-width: 1100px;
+    margin: 60px auto;
+    display: flex;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px #00000015;
+}
+
+.contact-info {
+    width: 40%;
+    padding: 45px 35px;
+    background: #102a56;
+    color: white;
+}
+
+.contact-info h2 {
+    margin-bottom: 20px;
+    color: #ffc857;
+}
+
+.contact-info p {
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.info i {
+    color: #ffc857;
+    font-size: 20px;
+}
+
+/* Contact form */
+
+.contact-form {
+    width: 60%;
+    padding: 45px;
+}
+
+.contact-form h2 {
+    color: #102a56;
+    margin-bottom: 25px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+    font-size: 15px;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    border-color: #2474b5;
+    box-shadow: 0 0 5px #2474b550;
+}
+
+.contact-form textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 100%;
+    background: #2474b5;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #102a56;
+    transform: translateY(-2px);
+}
+
+#result {
+    color: green;
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* Footer */
+
+footer {
+    background: #102a56;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 768px) {
+
+    header {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .contact-section {
+        flex-direction: column;
+        margin: 25px 15px;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+        padding: 30px 22px;
+    }
+
+    .banner h1 {
+        font-size: 32px;
+    }
+}
+
+    </style>
+  
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <i class="fas fa-graduation-cap"></i>
+        KLE COLLEGE
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Courses</a>
+        <a href="#">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="banner">
+    <h1>CONTACT US</h1>
+    <p>We are always here to help you!</p>
+</section>
+
+<section class="contact-section" id="contact">
+
+    <div class="contact-info">
+        <h2>Get In Touch</h2>
+        <p>Have questions about admission or courses?
+        Contact our college team.</p>
+
+        <div class="info">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Bagalakot, Karnataka, India</span>
+        </div>
+
+        <div class="info">
+            <i class="fas fa-phone"></i>
+            <span>+91 8904601004</span>
+        </div>
+
+        <div class="info">
+            <i class="fas fa-envelope"></i>
+            <span>klecollege@gmail.com</span>
+        </div>
+
+        <div class="info">
+            <i class="fas fa-globe"></i>
+            <span>www.klecollege.com</span>
+        </div>
+    </div>
+
+    <div class="contact-form">
+        <h2>Send Us A Message</h2>
+
+        <form id="contactForm">
+
+            <input type="text" id="name"
+            placeholder="Your Full Name" required>
+
+            <input type="email" id="email"
+            placeholder="Your Email Address" required>
+
+            <input type="tel" id="phone"
+            placeholder="Your Phone Number" required>
+
+            <select id="course" required>
+                <option value="">Select Course</option>
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>B.Com</option>
+                <option>B.Sc</option>
+                <option>BA</option>
+            </select>
+
+            <textarea id="message"
+            placeholder="Write Your Message..."
+            required></textarea>
+
+            <button type="submit">
+                Send Message <i class="fas fa-paper-plane"></i>
+            </button>
+
+        </form>
+
+        <p id="result"></p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 KLE College | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

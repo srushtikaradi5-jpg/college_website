@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Student Facilities</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f1f4f9;
+        }
+
+        header {
+            background: #173d70;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background: #102c50;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            color: #173d70;
+            margin-top: 30px;
+        }
+
+        .facilities {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,
+            minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px #ccc;
+        }
+
+        .card h3 {
+            color: #173d70;
+        }
+
+        .card button {
+            background: #173d70;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .card button:hover {
+            background: #2877c7;
+        }
+
+        .registration {
+            background: white;
+            padding: 25px;
+            margin: 30px auto;
+            max-width: 500px;
+            border-radius: 10px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            box-sizing: border-box;
+        }
+
+        .submit {
+            width: 100%;
+            background: rgb(7, 150, 7);
+            color: white;
+            padding: 12px;
+            border: none;
+            cursor: pointer;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #173d70;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+       
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1 class="vde">COLLEGE STUDENT FACILITIES</h1>
+    <p>Quality Education and Better Student Life</p>
+</header>
+
+<nav>
+    <a href="#home" onclick="location.href='Home.html'">Home</a>
+    
+</nav>
+
+<div class="container" id="home">
+
+    <h2>Welcome to Our College</h2>
+
+    <p style="text-align:center">
+        Our college provides modern facilities
+        for students to improve their knowledge,
+        skills and overall development.
+    </p>
+
+    <h2 id="facilities">Our Student Facilities</h2>
+
+    <div class="facilities">
+
+        <div class="card">
+            <h3 >📚 Library</h3>
+            <p>Books, journals and reading facilities.</p>
+            <button onclick="location.href='Library.html'">
+                View Details
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>💻 Computer Lab</h3>
+            <p>Modern computers and internet facilities.</p>
+            <button onclick="location.href='computer.html'">
+                View Details
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>🏫 Classrooms</h3>
+            <p>Smart classrooms and comfortable seating.</p>
+            <button onclick="location.href='classroom.html'">
+                View Details
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>⚽ Sports</h3>
+            <p>Indoor and outdoor sports facilities.</p>
+            <button onclick="location.href='sports.html'">
+                View Details
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>🏠 Hostel</h3>
+            <p>Accommodation facilities for students.</p>
+            <button onclick="location.href='Hostel.html'">
+                View Details
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>🚌 Transport</h3>
+            <p>College bus and transportation facilities.</p>
+            <button onclick="location.href='transport.html'">
+                View Details
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>🍽️ Cafeteria</h3>
+            <p>Healthy food and refreshments.</p>
+            <button onclick="location.href='cafateria.html'">
+                View Details
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>🏥 Medical Facility</h3>
+            <p>Basic medical assistance for students.</p>
+            <button onclick="location.href='Medical.html'">
+                View Details
+            </button>
+        </div>
+
+    </div>
+
+    <h2 id="register">Student Facility Registration</h2>
+
+    <div class="registration">
+
+        <form id="studentForm">
+
+            <label>Student Name</label>
+            <input type="text" id="name"
+                   placeholder="Enter Student Name" required>
+
+            <label>Roll Number</label>
+            <input type="number" id="roll"
+                   placeholder="Enter Roll Number" required>
+
+            <label>Email</label>
+            <input type="email" id="email"
+                   placeholder="Enter Email" required>
+
+            <label>Course</label>
+            <select id="course" required>
+                <option value="">Select Course</option>
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>B.Com</option>
+                <option>MCA</option>
+                <option>MBA</option>
+            </select>
+
+            <label>Select Facility</label>
+            <select id="facility" required>
+                <option value="">Select Facility</option>
+                <option>Library</option>
+                <option>Computer Lab</option>
+                <option>Sports</option>
+                <option>Hostel</option>
+                <option>Transport</option>
+                <option>Cafeteria</option>
+            </select>
+
+            <button class="submit" type="submit" onclick="location.href='Gallery.html'">
+                Register Now
+            </button>
+
+        </form>
+
+        <div id="result"></div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>College Student Facilities Management System</p>
+    <p>Copyright © 2026 All Rights Reserved</p>
+</footer>
+
+<script>
+
+function showInfo(facility) {
+
+    let details = {
+        "Library": "Library provides books, journals and reading rooms.",
+        "Computer Lab": "Computer lab provides computer and internet access.",
+        "Classrooms": "Classrooms provide comfortable learning environments.",
+        "Sports": "Sports facilities support physical fitness and teamwork.",
+        "Hostel": "Hostel provides student accommodation.",
+        "Transport": "Transport provides college bus services.",
+        "Cafeteria": "Cafeteria provides food and refreshments.",
+        "Medical Facility": "Medical facility provides basic healthcare assistance."
+    };
+
+    alert(facility + "\n\n" + details[facility]);
+
+}
+
+document.getElementById("studentForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let roll = document.getElementById("roll").value;
+    let email = document.getElementById("email").value;
+    let course = document.getElementById("course").value;
+    let facility = document.getElementById("facility").value;
+
+    let result = document.getElementById("result");
+
+    result.innerHTML = `
+        <h3 style="color:green">
+            Registration Successful!
+        </h3>
+        <p><b>Name:</b> ${escapeHTML(name)}</p>
+        <p><b>Roll Number:</b> ${escapeHTML(roll)}</p>
+        <p><b>Email:</b> ${escapeHTML(email)}</p>
+        <p><b>Course:</b> ${escapeHTML(course)}</p>
+        <p><b>Facility:</b> ${escapeHTML(facility)}</p>
+    `;
+
+    alert("Student Facility Registration Successful!");
+
+    this.reset();
+
+});
+
+function escapeHTML(value) {
+    return value.replace(/[&<>"']/g, function(char) {
+        return {
+            '&': '&amp;',
+            '<': '&lt;',
+            '>': '&gt;',
+            '"': '&quot;',
+            "'": '&#39;'
+        }[char];
+    });
+}
+
+</script>
+<footer>
+    <p>© 2026 KLE BCA & BBA College. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
